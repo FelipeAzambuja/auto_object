@@ -1,6 +1,6 @@
 <?php
 
-use Felipe\AutoObject\AutoObject;
+use FelipeAz\AutoObject\AutoObject;
 use PHPUnit\Framework\TestCase;
 
 class AutoObjectTest extends TestCase

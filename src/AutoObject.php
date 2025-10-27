@@ -1,6 +1,6 @@
 <?php
 
-namespace Felipe\AutoObject;
+namespace FelipeAz\AutoObject;
 class AutoObject implements \ArrayAccess, \JsonSerializable {
     private $data = [];
 

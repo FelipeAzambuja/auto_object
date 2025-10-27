@@ -1,10 +1,12 @@
 {
-    "name": "felipe/auto_object",
+    "name": "felipeaz/auto_object",
+    "type":"library",
     "description": "make objects in php easy",
     "license": "MIT",
+    "minimum-stability": "dev",
     "autoload": {
         "psr-4": {
-            "Felipe\\AutoObject\\": "src/"
+            "FelipeAz\\AutoObject\\": "src/"
         }
     },
     "authors": [
